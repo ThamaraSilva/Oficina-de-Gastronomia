@@ -1,0 +1,113 @@
+body {
+  background-color: #f3f2f2;  
+  font-family: "Vidaloka", serif;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.box {
+  background-color: #e0e0e0;
+  border-radius: 2vh;
+  padding: 2vh 2vw;
+  width: 45vw; 
+  color: #002c06;
+}
+
+main {
+  flex: 1; /* ocupa o espaço restante */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+fieldset {
+  border: 0.3vh solid #8f0303e6;
+  border-radius: 1.5vh;
+}
+
+legend {
+  border: 0.2vh solid #8f0303e6;
+  padding: 1.5vh 1.5vw;
+  border-radius: 1.5vh;
+  text-align: center;
+  background-color: rgba(143, 3, 3, 0.8);
+  color: #ffffff;
+  font-size: 2.5vh;
+}
+
+.inputBox {
+  position: relative;
+  font-weight: 600;
+}
+
+.inputUser {
+  background: none;
+  border: none;
+  border-bottom: 0.15vh solid #ffffff;
+  outline: none;
+  color: #0b4613;
+  font-size: 2vh;
+  width: 100%;
+  letter-spacing: 0.3vw;
+}
+
+.labelInput {
+  position: absolute;
+  top: 0vh;
+  left: 0vw;
+  pointer-events: none;
+  transition: 0.5s;
+}
+
+.botoes {
+  display: flex;
+  justify-content: center;
+  gap: 2vw;
+  margin-top: 3vh;
+}
+
+.enviar {
+  padding: 1.5vh 2vw;
+  background-color: #002c06;
+  color: #ffffff;
+  font-size: 2vh;
+  font-weight: 600;
+  border-radius: 1.5vh;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.enviar:hover {
+  background-color: #014d0c;
+  font-size: 2.1vh ;
+}
+
+input[type="radio"] {
+  cursor: pointer;
+}
+
+label {
+  cursor: pointer;
+}
+b{
+  cursor: pointer;
+}
+.autor {
+  text-align: center;
+  color: #5f3a0f;
+  font-family: "Vidaloka", serif;
+  font-size: 0.8rem;
+
+  margin-top: 3rem; 
+  margin-bottom: 1rem;
+  padding-top: 1rem;
+
+  width: 35%;              
+  margin-left: auto;      
+  margin-right: auto;
+  border-top: 1px solid #5f3a0f
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" type="text/css" href="formulario.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição | Oficina gastronômica</title>
+</head>
+
+<body>
+  <main>
+    <div class="box">
+      <form action="">
+         <fieldset>
+          <legend><b>Formulário de inscrição</b></legend>
+          <br>
+
+          <div class="inputBox">            
+            <label for="nome"><b>Nome completo</b></label>
+            <input type="text" name="nome" id="nome" class="inputUser" required placeholder="Insira seu nome completo">
+          </div>
+
+          <br><br>
+
+          <div class="inputBox">            
+            <label for="cpf"><b>CPF</b></label>
+            <input type="text" name="cpf" id="cpf" class="inputUser" required placeholder="XXX.XXX.XXX-XX">
+          </div>
+
+          <br><br>
+          <div class="inputBox">            
+            <label for="email"><b>Email</b></label>
+            <input type="email" name="email" id="email" class="inputUser" required placeholder="Insira seu email">
+          </div>
+
+          <br><br>
+
+          <div class="inputBox">            
+            <label for="telefone"><b>Telefone</b></label>
+            <input type="tel" name="telefone" id="telefone" class="inputUser" required placeholder="(00) 0000-0000">
+          </div>
+
+          <br><br>
+
+          <div class="inputBox">
+            <label for="data_nascimento"><b>Data de nascimento</b></label>
+            <input type="date" name="data_nascimento" id="data_nascimento" class="inputUser" required>
+          </div>
+          
+          <br><br>
+
+          <p><b>Turno de preferência<b></p>
+             <div class="texto">
+                <input type="radio" name="turno" id="manha" value="manha" required>
+           
+                <label for="manha">Manhã (9:00)</label>
+                
+                <input type="radio" name="turno" id="tarde" value="tarde" required>
+                <label for="tarde">Tarde (14:00)</label>
+            </div>
+
+            <br><br>
+
+          <p><b>Experiência prévia em cozinha</b></p>
+          <div class="texto">
+            <input type="radio" name="experiencia" id="nenhuma" value="nenhuma" required>
+            <label for="nenhuma">Nenhuma experiência</label><br>
+            
+            <input type="radio" name="experiencia" id="basica" value="basica" required>
+            <label for="basica">Básica </label><br>
+
+            <input type="radio" name="experiencia" id="intermediaria" value="intermediaria" required>
+            <label for="intermediaria">Intermediária</label><br>
+            
+            <input type="radio" name="experiencia" id="avancada" value="avancada" required>
+            <label for="avancada">Avançada</label><br>
+
+            <input type="radio" name="experiencia" id="profissional" value="profissional" required>
+            <label for="profissional">Profissional</label><br><br>
+          </div>
+          <div class="botoes">
+              <input type="reset" value="Limpar formulário" class="enviar">              
+              <input type="submit" name="submit" id="submit" class="enviar" value="Enviar">
+          </div>
+
+         </fieldset> 
+      </form>
+    </div>
+  </main>
+  <div class="autor">
+    Site por: Thamara de Jesus Silva - 1º DS-M
+  </div>
+
+</body>
+</html>

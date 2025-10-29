@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navegação</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      color: #ffffff;
+      font-family: "Vidaloka", serif;
+    }
+
+    .img {
+      height: 100dvh;
+      background: linear-gradient(rgba(28, 121, 4, 0.5), rgba(28, 121, 4, 0.7)), url(ai.jpg) no-repeat center;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding-top: 8vh; 
+      gap: 1.5rem; 
+      position: relative;
+    }
+
+    .botao1,
+    .botao2 {
+      color: #ffffff;
+      text-decoration: none;
+      background-color: rgba(13, 56, 2, 0.5);
+      border: 2px solid #ffffff;
+      border-radius: 0.5rem;
+      display: inline-block;
+      text-align: center;
+      margin: 1.2rem;
+    }
+
+    .botao1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      padding: 1rem 2rem;
+    }
+
+    .botao2 {
+      font-size: 1.2rem;
+      padding: 0.8rem 1.5rem;
+    }
+
+    .botao1:hover{ 
+      background-color: rgba(13, 56, 2, 0.9);
+      font-size: 1.6rem;
+    }
+
+    .botao2:hover{ 
+      background-color: rgba(13, 56, 2, 0.9);
+      font-size: 1.3rem;
+    }
+
+    .icone:hover{
+      color: #d1d1d1;
+      font-size: 2.7rem;
+    }
+
+    .icone {
+      color: #f7f7f7;
+      position: absolute;
+      top: 2rem;
+      left: 1.5rem;
+      font-size: 2.5rem;
+    }
+    
+    .icone2 {
+      font-size: 2.5rem;
+      margin-right: 10px;
+      color: #f7f7f7;
+    }
+
+    .alinhar {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      color: #f7f7f7;
+      font-family:"Vidaloka", serif;
+      gap: 15px;
+    }
+
+    .linkinsta {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: #f7f7f7;
+      font-size: 1.5rem;
+    }
+
+    .linkinsta:hover .linktexto {
+      text-decoration: underline;
+      font-size: 1.6rem;
+    }
+
+    .telefone {
+      margin-right: 10px;
+      font-size: 2rem;
+    }
+
+    .telefonea {
+      display: flex;
+      align-items: center;
+      font-size: 1.5rem;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="img">
+    <a href="principal.html" target="principal">
+      <i class="fa-solid fa-house-chimney icone"> </i>
+    </a>
+    <br>
+    <a class="botao1" href="formulario.html" target="principal">Inscrever-me</a>
+    <a class="botao2" href="profissionais.html" target="principal">Profissionais</a>
+    <a class="botao2" href="saiba.html" target="principal">Saiba mais</a>
+
+    <div class="alinhar">
+      <a href="https://www.instagram.com/pasta.la.vista00/" target="_blank" class="linkinsta">
+        <i class="fa-brands fa-instagram icone2"></i>
+        <span class="linktexto">Instagram</span>
+      </a>
+      <div class="telefonea">
+        <i class="fa-solid fa-phone telefone"></i>
+        <div> (00) 0000-0000</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
